@@ -1,0 +1,33 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python virtual environment
+ml/.venv/
+
+# Local database and uploaded images
+data/*.db
+data/uploads/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# EcoSortAI local database and user uploads
+data/
+!data/.gitkeep
+
+# Python virtual environment and cache
+ml/.venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+!.env.example

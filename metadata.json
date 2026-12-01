@@ -1,0 +1,6 @@
+{
+  "name": "EcoSort AI",
+  "description": "AI-powered intelligent waste segregation, recycling guidance, and sustainability analytics platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
